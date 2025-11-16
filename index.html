@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRIDGE Scam Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>BRIDGE 🛡️</h1>
+        <p>Your instant Scam Classification Tool.</p>
+    </header>
+
+    <main>
+        <section id="intro" class="container">
+            <h2>Not Sure If It's a Scam? Start Here.</h2>
+            <p>Answer 6 quick questions to classify the incident and get immediate guidance on what to do next. Your safety is our priority.</p>
+            <button id="startButton">Start Classification</button>
+        </section>
+
+        <form id="quizForm" class="container hidden">
+            <div class="question-step" data-step="1">
+                <h3>1/6. How were you contacted?</h3>
+                <label><input type="radio" name="q1_method" value="Phone" required> Phone Call</label>
+                <label><input type="radio" name="q1_method" value="Email"> Email</label>
+                <label><input type="radio" name="q1_method" value="Text"> Text Message</label>
+            </div>
+            
+            <div class="question-step hidden" data-step="2">
+                <h3>2/6. Who did the caller/sender claim to be?</h3>
+                <label><input type="radio" name="q2_impersonation" value="Government" required> Government / Police / IRS</label>
+                <label><input type="radio" name="q2_impersonation" value="Bank"> Bank or Credit Card Company</label>
+                <label><input type="radio" name="q2_impersonation" value="Tech"> Tech Support (Microsoft/Apple)</label>
+            </div>
+
+            <div class="question-step hidden" data-step="3">
+                <h3>3/6. Did they threaten you with immediate action?</h3>
+                <label><input type="radio" name="q3_threat" value="YesThreat" required> Yes (Arrest, Lawsuit, Account Closure)</label>
+                <label><input type="radio" name="q3_threat" value="NoThreat"> No, just asked for information/money</label>
+            </div>
+
+            <div class="question-step hidden" data-step="4">
+                <h3>4/6. What payment method did they demand?</h3>
+                <label><input type="radio" name="q4_payment" value="GiftCard" required> Gift Cards (iTunes, Amazon)</label>
+                <label><input type="radio" name="q4_payment" value="Wire"> Wire Transfer or Crypto</label>
+                <label><input type="radio" name="q4_payment" value="CreditCard"> Credit Card / Bank Details</label>
+            </div>
+
+            <div class="question-step hidden" data-step="5">
+                <h3>5/6. Did you lose any money or give personal details?</h3>
+                <label><input type="radio" name="q5_loss" value="YesLoss" required> Yes, I sent money or gave details</label>
+                <label><input type="radio" name="q5_loss" value="NoLoss"> No, I hung up / closed the message</label>
+            </div>
+            
+            <div class="question-step hidden" data-step="6">
+                <h3>6/6. Were they demanding you act 'now'?</h3>
+                <label><input type="radio" name="q6_urgency" value="Immediate" required> Yes, they emphasized immediate action.</label>
+                <label><input type="radio" name="q6_urgency" value="Later"> No, there was no strong urgency.</label>
+            </div>
+
+            <div id="navigationButtons" class="hidden">
+                <button type="button" id="prevButton" class="secondary-button">Previous</button>
+                <button type="button" id="nextButton">Next</button>
+                <button type="submit" id="submitButton" class="hidden primary-button">Get My Result</button>
+            </div>
+        </form>
+
+        <section id="results" class="container hidden">
+            </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
